@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "41739570834",
+    "project_id": "luxe-shop-4bf2b",
+    "storage_bucket": "luxe-shop-4bf2b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41739570834:android:19f1ba713c652c0269e04b",
+        "android_client_info": {
+          "package_name": "com.luxeshop.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "41739570834-8ab46qg378r03boo6bblr65u342ia8m2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.luxeshop.app",
+            "certificate_hash": "861cfd43cb4a6923a449da5b359b470cc96aa204"
+          }
+        },
+        {
+          "client_id": "41739570834-e5pn1rfk48c2nkegdjaakj9m9fi536nh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbpRhPsJR5SmWgL9EsRoGjdfObZ4iov6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "41739570834-e5pn1rfk48c2nkegdjaakj9m9fi536nh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "41739570834-8f3vro3chd0d4a237c73s4uhut9588ms.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.luxeshop.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
